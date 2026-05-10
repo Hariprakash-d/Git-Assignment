@@ -9,6 +9,14 @@ def sub(a,b):
 def mul(a,b):
     return a*b
 
+def div(a,b):
+    if b==0:
+        print('ZeroDivisionError: Denominator cannot be zero')
+        b = int(input('Enter a new value for Denominator:'))
+        print()
+        return div(a,b)
+    return a/b
+
 x = ''
 def print_statements():
     print('Press Y to continue. X to terminate.')
