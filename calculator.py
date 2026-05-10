@@ -61,6 +61,9 @@ while x=='Y':
 
     elif op == '*':
         result = mul(a,b)
+
+    elif op == '/':
+        result = div(a,b)
         
 
     print(result)  
