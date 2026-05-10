@@ -17,6 +17,10 @@ def div(a,b):
         return div(a,b)
     return a/b
 
+def sqruare(a):
+    return a*a
+
+
 x = ''
 def print_statements():
     print('Press Y to continue. X to terminate.')
@@ -24,7 +28,7 @@ def print_statements():
     x = input('X OR Y?').strip().upper()
     print()
 
-sym = ['+','-','*','/']
+sym = ['+','-','*','/','**']
 
 print('Welcome to my calculator. Press Y to start.\n')
 
@@ -49,7 +53,8 @@ while x=='Y':
     
     op = oper(op)
 
-    b = int(input('enter second value:'))
+    if op != '**':
+        b = int(input('enter second value:'))
     print()
 
 
@@ -64,6 +69,9 @@ while x=='Y':
 
     elif op == '/':
         result = div(a,b)
+
+    elif op == '**':        
+        result = sqruare(a)
         
 
     print(result)  
